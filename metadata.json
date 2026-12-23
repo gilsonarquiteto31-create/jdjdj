@@ -1,0 +1,6 @@
+{
+  "name": "NuvemHub",
+  "description": "Gerenciador e hub de aplicativos web que executa serviços dentro do próprio app sem instalar APKs no celular.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
